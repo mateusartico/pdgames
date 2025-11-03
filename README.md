@@ -5,7 +5,7 @@
 
 Construir um site simples usando HTML semântico e CSS básico, com foco em estrutura, hierarquia e organização visual.
 
-###💡 Contexto
+### 💡 Contexto
 
 Vocês foram contratados para criar o site institucional de uma empresa de jogos "PD Games".
 
