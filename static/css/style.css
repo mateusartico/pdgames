@@ -12,6 +12,7 @@ body {
     min-height: 100vh;
 }
 
+
 header {
     background: #23374f;
     color: white;
@@ -35,11 +36,11 @@ header {
 }
 
 header h1 {
-    font-size: 3rem;
+    font-size: 4rem;
     font-weight: 700;
-    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
-    color: #f9b91e;
+    color: white;
 }
+
 
 nav ul {
     list-style: none;
@@ -84,7 +85,7 @@ section {
     margin-bottom: 2rem;
 }
 
-.destaque {
+.important {
     background: linear-gradient(135deg, #f9b91e 0%, #e6a61a 100%);
     color: #23374f;
     text-align: center;
@@ -94,14 +95,14 @@ section {
     box-shadow: 0 8px 25px rgba(249, 185, 30, 0.3);
 }
 
-.destaque h2 {
+.important h2 {
     color: #23374f;
     font-size: 2.5rem;
     margin-bottom: 1rem;
     font-weight: 700;
 }
 
-.destaque p {
+.important p {
     font-size: 1.2rem;
     opacity: 0.9;
 }
@@ -156,4 +157,19 @@ footer {
 footer p {
     margin-bottom: 0.8rem;
     opacity: 0.9;
+}
+
+.pd-games-header {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+}
+
+.pd-games-header div {
+    text-align: left;
+}
+
+.pd-games-header p {
+    padding: 5px 10px;
+    background-color: rgba(255,255,255,0.1);
 }
