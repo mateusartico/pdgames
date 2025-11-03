@@ -1,7 +1,7 @@
 # Atividade-Html-2-tarde
 
-🧩 Atividade: “Criação de um site institucional completo”
-🎯 Objetivo
+# 🧩 Atividade: “Criação de um site institucional completo”
+## 🎯 Objetivo
 
 Construir um site simples usando HTML semântico e CSS básico, com foco em estrutura, hierarquia e organização visual.
 
@@ -11,13 +11,13 @@ Vocês foram contratados para criar o site institucional de uma empresa de jogos
 
 ### O site deve ser estruturado semanticamente e conter ao menos 4 páginas interligadas entre si:
 
-Página Inicial
+- Página Inicial
 
-Sobre a Empresa
+- Sobre a Empresa
 
-Serviços ou Produtos
+- Serviços ou Produtos
 
-Contato
+- Contato
 
 ### 🧱 Estrutura HTML (obrigatória)
 
@@ -26,67 +26,67 @@ Não é permitido o uso de "div" para estruturar conteúdo principal — apenas 
 
 As páginas devem conter:
 
-Cabeçalho com logotipo (pode ser um texto) e menu de navegação.
+- Cabeçalho com logotipo (pode ser um texto) e menu de navegação.
 
-Rodapé com informações de contato ou direitos autorais.
+- Rodapé com informações de contato ou direitos autorais.
 
-Títulos e subtítulos bem organizados hierarquicamente.
+- Títulos e subtítulos bem organizados hierarquicamente.
 
-Um bloco principal de conteúdo (main) em cada página.
+- Um bloco principal de conteúdo (main) em cada página.
 
-Imagens e textos descritivos coerentes com o tema da empresa.
+- Imagens e textos descritivos coerentes com o tema da empresa.
 
-Uma área de destaque na página inicial (por exemplo: uma apresentação, um banner, ou uma frase de impacto).
+- Uma área de destaque na página inicial (por exemplo: uma apresentação, um banner, ou uma frase de impacto).
 
 ### 🎨 Estilo CSS (nível básico)
 
 Criem um único arquivo CSS externo.
 O estilo deve:
 
-Aplicar cores harmoniosas e contrastantes.
+- Aplicar cores harmoniosas e contrastantes.
 
-Definir uma fonte principal e tamanhos coerentes.
+- Definir uma fonte principal e tamanhos coerentes.
 
-Centralizar ou alinhar o conteúdo de forma visualmente agradável.
+- Centralizar ou alinhar o conteúdo de forma visualmente agradável.
 
-Incluir espaçamento (margin/padding) entre seções.
+- Incluir espaçamento (margin/padding) entre seções.
 
-Ter destaque visual para o menu de navegação.
+- Ter destaque visual para o menu de navegação.
 
-Alterar a cor de links quando o usuário passa o mouse.
+- Alterar a cor de links quando o usuário passa o mouse.
 
-Deixar o rodapé claramente separado do restante da página.
+- Deixar o rodapé claramente separado do restante da página.
 
 ### ⚠️ Evitem usar frameworks ou resets prontos. Tudo deve ser feito manualmente, com CSS puro.
 
 ### 🧭 Requisitos de Navegação
 
-O menu deve permitir navegar entre as 4 páginas.
+- O menu deve permitir navegar entre as 4 páginas.
 
-Cada página deve abrir corretamente e mostrar seu conteúdo exclusivo.
+- Cada página deve abrir corretamente e mostrar seu conteúdo exclusivo.
 
-Todos os links e imagens devem funcionar.
+- Todos os links e imagens devem funcionar.
 
-Os nomes dos arquivos devem ser coerentes e organizados.
+- Os nomes dos arquivos devem ser coerentes e organizados.
 
 ### 🧠 Desafios Extras (para quem terminar antes do tempo)
 
-Adicionar uma galeria de imagens sem usar table.
+- Adicionar uma galeria de imagens sem usar table.
 
-Criar uma seção de depoimentos com destaque visual.
+- Criar uma seção de depoimentos com destaque visual.
 
-Adicionar um formulário de contato sem usar form como decoração (usando campos corretos).
+- Adicionar um formulário de contato sem usar form como decoração (usando campos corretos).
 
-Criar uma versão de tema escuro alternando cores no CSS.
+- Criar uma versão de tema escuro alternando cores no CSS.
 
 ### 🧩 Entrega
 
-Entreguem o projeto completo em uma pasta com:
+- Entreguem o projeto completo em uma pasta com:
 
-Arquivo principal index.html
+- Arquivo principal index.html
 
-Outras páginas .html
+- Outras páginas .html
 
-Uma pasta css/ com o arquivo de estilos
+- Uma pasta css/ com o arquivo de estilos
 
-Uma pasta imagens/ (se usarem imagens)
+- Uma pasta imagens/ (se usarem imagens)
