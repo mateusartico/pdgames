@@ -73,7 +73,7 @@ nav a:hover {
 main {
     max-width: 900px;
     margin: 3rem auto;
-    padding: 0 1.5rem;
+    padding: 1.5rem;
     background: rgba(255,255,255,0.95);
     border-radius: 20px;
     box-shadow: 0 10px 30px rgba(0,0,0,0.2);
@@ -81,18 +81,21 @@ main {
 }
 
 section {
-    padding: 3rem 2.5rem;
-    margin-bottom: 2rem;
+    padding: 2rem 2.5rem;
+    margin: 1rem 0;
+    width: 100%;
+}
+
+section a:hover {
+    color: #f9b91e;
 }
 
 .important {
-    background: linear-gradient(135deg, #f9b91e 0%, #e6a61a 100%);
+    background: #f9b91e;
     color: #23374f;
     text-align: center;
-    border-radius: 15px;
-    margin-bottom: 3rem;
-    padding: 4rem 2rem;
-    box-shadow: 0 8px 25px rgba(249, 185, 30, 0.3);
+    border-radius: 50px;
+
 }
 
 .important h2 {
@@ -134,6 +137,14 @@ article {
     background: white;
     border-radius: 10px;
     box-shadow: 0 4px 15px rgba(35, 55, 79, 0.1);
+}
+
+.game-image {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 1rem;
 }
 
 address {
